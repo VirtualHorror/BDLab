@@ -1,0 +1,1 @@
+Run a whole script with pig -x local crop.pig. Or type pig -x local and paste the lines one query at a time, which keeps each output separate.

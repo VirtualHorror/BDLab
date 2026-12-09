@@ -1,0 +1,17 @@
+cd ~/<USN>/hadoop-3.2.2 && source bash.sh
+cd ~/<USN>/spark-3.5.2-bin-hadoop3 && source bash.sh
+cd ~/<USN>/pig-0.17.0 && source bash.sh
+
+Copy each dataset from the network drive into its program folder with a short name, for example cp /path/4B_crop_production.csv crop.csv. Short names used below: emp.txt, titanic.csv, weather.txt, crop.csv, athletes.csv, hosts.csv, retail.csv.
+
+javac WC.java
+jar cf wc.jar *.class
+hadoop jar wc.jar WC input.txt out
+cat out/*
+
+Ignore Note: warnings from javac. Run rm -r out before you run a program a second time.
+
+gedit input.txt
+Hello Hadoop
+Goodbye Hadoop
+Hello World

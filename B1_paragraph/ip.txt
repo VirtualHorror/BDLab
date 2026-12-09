@@ -1,0 +1,5 @@
+Input: gedit para.txt and type the paragraph the examiner gives you, with no empty lines.
+Run: spark-submit para.py para.txt 2>/dev/null
+
+Big data is big
+Spark is fast
